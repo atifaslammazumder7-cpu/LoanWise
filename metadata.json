@@ -1,0 +1,6 @@
+{
+  "name": "Loan Calculator",
+  "description": "A completely offline, material-designed loan calculator with visual repayment analysis, loan health grading, and detailed charge breakdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
